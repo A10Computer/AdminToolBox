@@ -32,10 +32,6 @@ Admin- und Diagnose-Werkzeugkasten für Windows 10 und 11. Keine Installation, k
 
 ⭐ Favoriten per Rechtsklick · 🔍 Suchfeld · 🌗 Hell/Dunkel · 🇩🇪/🇬🇧 umschaltbar
 
-### 🚀 Start
-
-`AdminToolBox.exe` starten. Für Systemänderungen: **„Als Admin neu starten“**.
-
 ### 🔒 Datenschutz
 
 Keine Daten an Entwickler oder Dritte. Netzwerktests erreichen nur auf Knopfdruck öffentliche Server. Logs bleiben lokal unter `C:\Temp\Alpha10-Admin-Toolbox`.
@@ -49,7 +45,6 @@ Einige Funktionen ändern Firewall, Registry, Dienste und Konten. **Nutzung auf 
 **Freeware** – kostenlos für **Privatpersonen** (private Nutzung), **gemeinnützige Vereine** und **Schulen**.
 **Kommerzielle Nutzung ist nicht erlaubt** (Unternehmen, Selbstständige für ihre Arbeit, Firmengeräte, bezahlte IT-Dienstleistungen) – eine kommerzielle Lizenz kann über [alpha10.de](https://alpha10.de) angefragt werden.
 Die EXE darf **unverändert und kostenlos** weitergegeben werden. Vollständiger Text: [LICENSE.txt](LICENSE.txt), im Programm über „Lizenz“ in der Statusleiste.
-
 
 ---
 
@@ -68,10 +63,6 @@ Admin and diagnostics toolbox for Windows 10 and 11. No installation, no telemet
 - 📜 **Tools & Logs** – events, programs, drivers, tasks, GPO, HTML report
 
 ⭐ Favorites via right-click · 🔍 Search box · 🌗 Light/Dark · 🇩🇪/🇬🇧 switchable
-
-### 🚀 Start
-
-Run `AdminToolBox.exe`. For system changes: **"Restart as admin"**.
 
 ### 🔒 Privacy
 
