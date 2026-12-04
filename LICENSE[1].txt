@@ -1,0 +1,142 @@
+Alpha10 Admin Toolbox Pro – Lizenz / License
+© 2026 Björn Scherf · https://alpha10.de
+
+=====================================================================
+DEUTSCH  (English version below)
+=====================================================================
+
+LIZENZBEDINGUNGEN – FREEWARE FÜR PRIVATE UND GEMEINNÜTZIGE NUTZUNG
+
+1. Software und Rechteinhaber
+   „Alpha10 Admin Toolbox Pro“ (im Folgenden „Software“) einschließlich aller
+   Programmdateien und der Dokumentation ist urheberrechtlich geschützt.
+   Rechteinhaber ist Björn Scherf. Alle Rechte, die in dieser Lizenz nicht
+   ausdrücklich eingeräumt werden, bleiben vorbehalten.
+
+2. Erlaubte Nutzung (kostenlos)
+   Die Software darf kostenlos genutzt werden von
+   a) Privatpersonen für private, nicht-kommerzielle Zwecke auf eigenen Geräten,
+   b) gemeinnützigen Vereinen und Organisationen ohne Gewinnerzielungsabsicht
+      für ihre gemeinnützige Tätigkeit,
+   c) Schulen für Unterricht, Lehre und Schulverwaltung.
+
+3. Nicht erlaubte Nutzung
+   Ohne vorherige schriftliche Genehmigung des Rechteinhabers ist jede
+   kommerzielle Nutzung untersagt. Dazu gehört insbesondere die Nutzung
+   a) durch Unternehmen, Firmen und Gewerbetreibende jeder Größe,
+   b) durch Selbstständige und Freiberufler im Rahmen ihrer beruflichen Tätigkeit,
+   c) auf Geräten, die beruflich oder geschäftlich eingesetzt werden,
+   d) im Rahmen von IT-Dienstleistungen für Dritte (z. B. Support, Wartung,
+      Administration gegen Entgelt).
+   Eine Lizenz für die kommerzielle Nutzung kann beim Rechteinhaber angefragt
+   werden (Kontakt über https://alpha10.de).
+
+4. Weitergabe
+   Die Software darf nur unverändert und kostenlos weitergegeben werden, also
+   als unveränderte Programmdatei bzw. als unverändertes Download-Archiv. Dabei
+   gilt:
+   a) Für die Weitergabe darf kein Entgelt verlangt werden, auch nicht als Teil
+      eines kostenpflichtigen Produkts, Pakets oder Angebots.
+   b) Urheberrechtshinweise und diese Lizenz dürfen nicht entfernt oder
+      verändert werden.
+   c) Die Software darf nicht als eigenes Werk ausgegeben werden.
+   Wer die Software weitergibt, muss den Empfänger nicht weiter verpflichten –
+   für jeden Nutzer gelten diese Lizenzbedingungen unmittelbar.
+
+5. Veränderungen
+   Es ist nicht erlaubt, die Software zu verändern, zu übersetzen, zu bearbeiten
+   oder veränderte Fassungen weiterzugeben. Ist der Quellcode zugänglich, darf
+   er zum eigenen privaten Gebrauch gelesen und zu einer Programmdatei gebaut
+   werden; veränderte Fassungen dürfen nicht weitergegeben werden. Gesetzlich
+   zwingend erlaubte Handlungen (z. B. nach §§ 69d, 69e UrhG) bleiben unberührt.
+
+6. Gewährleistung und Haftung
+   Die Software wird unentgeltlich und ohne jede Gewähr für Fehlerfreiheit,
+   Vollständigkeit, ständige Verfügbarkeit oder Eignung für einen bestimmten
+   Zweck überlassen. Die Nutzung erfolgt auf eigene Verantwortung.
+   Einige Funktionen der Software ändern auf Wunsch Firewall, Registry,
+   Dienste, Benutzerkonten und Systemdateien. Vor größeren Eingriffen sollte
+   ein Wiederherstellungspunkt angelegt werden.
+   Der Rechteinhaber haftet nur bei Vorsatz und grober Fahrlässigkeit, bei
+   Verletzung von Leben, Körper oder Gesundheit sowie nach dem
+   Produkthaftungsgesetz. Im Übrigen ist die Haftung ausgeschlossen.
+
+7. Ende der Lizenz
+   Wer gegen diese Bedingungen verstößt, verliert das Recht zur Nutzung
+   automatisch. Die Software ist dann zu löschen.
+
+8. Schlussbestimmungen
+   Es gilt das Recht der Bundesrepublik Deutschland. Zwingende
+   Verbraucherschutzvorschriften des Staates, in dem ein Verbraucher seinen
+   gewöhnlichen Aufenthalt hat, bleiben unberührt. Ist eine Bestimmung
+   unwirksam, bleiben die übrigen wirksam. Maßgeblich ist die deutsche Fassung;
+   die englische Fassung dient dem Verständnis.
+
+
+=====================================================================
+ENGLISH
+=====================================================================
+
+LICENSE TERMS – FREEWARE FOR PRIVATE AND NON-PROFIT USE
+
+1. Software and rights holder
+   "Alpha10 Admin Toolbox Pro" (the "Software"), including all program files
+   and the documentation, is protected by copyright. The rights holder is
+   Björn Scherf. All rights not expressly granted in this license are reserved.
+
+2. Permitted use (free of charge)
+   The Software may be used free of charge by
+   a) private individuals for private, non-commercial purposes on their own
+      devices,
+   b) non-profit associations and organizations for their non-profit
+      activities,
+   c) schools for teaching, education and school administration.
+
+3. Prohibited use
+   Any commercial use is prohibited without the prior written permission of the
+   rights holder. This includes in particular use
+   a) by companies, businesses and traders of any size,
+   b) by self-employed persons and freelancers in the course of their work,
+   c) on devices used for professional or business purposes,
+   d) as part of IT services for third parties (e.g. paid support, maintenance
+      or administration).
+   A license for commercial use can be requested from the rights holder
+   (contact via https://alpha10.de).
+
+4. Redistribution
+   The Software may only be passed on unchanged and free of charge, i.e. as the
+   unmodified program file or the unmodified download archive. In doing so:
+   a) no fee may be charged for it, including as part of a paid product, bundle
+      or offer;
+   b) copyright notices and this license must not be removed or altered;
+   c) the Software must not be presented as one's own work.
+   These license terms apply directly to every user.
+
+5. Modifications
+   The Software must not be modified, translated or adapted, and modified
+   versions must not be distributed. Where the source code is accessible, it may
+   be read and built into a program file for one's own private use; modified
+   versions must not be passed on. Acts that are mandatorily permitted by law
+   (e.g. under Sections 69d, 69e of the German Copyright Act) remain unaffected.
+
+6. Warranty and liability
+   The Software is provided free of charge and without any warranty of
+   freedom from errors, completeness, continuous availability or fitness for a
+   particular purpose. Use is at your own risk.
+   Some functions of the Software change the firewall, registry, services,
+   user accounts and system files on request. A restore point should be
+   created before major changes.
+   The rights holder is liable only for intent and gross negligence, for injury
+   to life, body or health, and under the German Product Liability Act. Any
+   further liability is excluded.
+
+7. Termination
+   Anyone who violates these terms automatically loses the right to use the
+   Software and must delete it.
+
+8. Final provisions
+   The laws of the Federal Republic of Germany apply. Mandatory consumer
+   protection provisions of the country in which a consumer has their habitual
+   residence remain unaffected. Should any provision be invalid, the remaining
+   provisions remain in effect. The German version is authoritative; the
+   English version is provided for convenience.
