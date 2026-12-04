@@ -1,13 +1,14 @@
 <div align="center">
 
-# 🛠️ Alpha10 Admin Toolbox
+# 🛠️ Alpha10 Admin Toolbox Pro
 
 **166 Windows-Admin-Werkzeuge in einer Oberfläche · 166 Windows admin tools in one interface**
 
-![Version](https://img.shields.io/badge/Version-2.6.1_Final-2E5496)
+![Version](https://img.shields.io/badge/Version-2.6.2_Final-2E5496)
 ![Windows](https://img.shields.io/badge/Windows-10_%7C_11-0078D4?logo=windows)
 ![Arch](https://img.shields.io/badge/32_%2B_64_Bit-grey)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5.1-5391FE?logo=powershell&logoColor=white)
+![License](https://img.shields.io/badge/Lizenz-Freeware%20privat%20%2F%20Verein%20%2F%20Schule-8A6D00)
 
 🇩🇪 [Deutsch](#-deutsch) · 🇬🇧 [English](#-english)
 
@@ -43,7 +44,12 @@ Keine Daten an Entwickler oder Dritte. Netzwerktests erreichen nur auf Knopfdruc
 
 Einige Funktionen ändern Firewall, Registry, Dienste und Konten. **Nutzung auf eigene Verantwortung** – keine Haftung für Schäden oder Datenverlust. Vorher einen Wiederherstellungspunkt anlegen.
 
-### ☕ Unterstützen
+### 📜 Lizenz
+
+**Freeware** – kostenlos für **Privatpersonen** (private Nutzung), **gemeinnützige Vereine** und **Schulen**.
+**Kommerzielle Nutzung ist nicht erlaubt** (Unternehmen, Selbstständige für ihre Arbeit, Firmengeräte, bezahlte IT-Dienstleistungen) – eine kommerzielle Lizenz kann über [alpha10.de](https://alpha10.de) angefragt werden.
+Die EXE darf **unverändert und kostenlos** weitergegeben werden. Vollständiger Text: [LICENSE.txt](LICENSE.txt), im Programm über „Lizenz“ in der Statusleiste.
+
 
 ---
 
@@ -75,6 +81,12 @@ No data is sent to the developer or third parties. Network tests reach public se
 
 Some functions change the firewall, registry, services and accounts. **Use at your own risk** – no liability for damage or data loss. Create a restore point first.
 
+### 📜 License
+
+**Freeware** – free for **private individuals** (private use), **non-profit associations** and **schools**.
+**Commercial use is not permitted** (companies, self-employed persons for their work, business devices, paid IT services) – a commercial license can be requested via [alpha10.de](https://alpha10.de).
+The EXE may be passed on **unchanged and free of charge**. Full text: [LICENSE.txt](LICENSE.txt), in the program via “License” in the status bar.
+
 ### ☕ Support
 
 [♥ Support the developer](https://ko-fi.com/alpha10)
@@ -82,5 +94,7 @@ Some functions change the firewall, registry, services and accounts. **Use at yo
 ---
 
 <div align="center">
+
+Alpha10 Admin Toolbox Pro · [Lizenz / License](LICENSE.txt)
 
 </div>
