@@ -27,12 +27,6 @@ Favoriten per Rechtsklick, Suchfeld unten links, Hell/Dunkel und Deutsch/Englisc
 
 `AdminToolBox.exe` starten. Anzeigen funktionieren ohne Adminrechte, für Änderungen am System oben auf „Als Admin neu starten“ klicken. Kurzanleitung: `Readme.pdf`, ausführlicher: `Alpha10-Admin-Toolbox-Handbuch.pdf`.
 
-Selbst bauen (einmalig `Install-Module ps2exe -Scope CurrentUser`):
-
-```powershell
-powershell -ExecutionPolicy Bypass -File build.ps1
-```
-
 ## Datenschutz
 
 Es werden keine Daten an mich oder Dritte gesendet. Netzwerktests gehen nur auf Knopfdruck an öffentliche Server. Logs und Berichte bleiben lokal unter `C:\Temp\Alpha10-Admin-Toolbox`.
@@ -43,11 +37,14 @@ Einige Funktionen ändern Firewall, Registry, Dienste und Benutzerkonten. Nutzun
 
 ## Lizenz
 
-Freeware für Privatpersonen, gemeinnützige Vereine und Schulen. Kommerzielle Nutzung nur mit schriftlicher Genehmigung, Anfrage über [alpha10.de](https://alpha10.de). Weitergabe nur unverändert und kostenlos. Volltext: [LICENSE.txt](LICENSE.txt).
+Freeware für Privatpersonen, gemeinnützige Vereine und Schulen. Kommerzielle Nutzung nur mit schriftlicher Genehmigung, Anfrage über [alpha10.de](https://alpha10.de). 
+Weitergabe nur unverändert und kostenlos. Volltext: [LICENSE.txt](LICENSE.txt).
 
 Wer das Projekt unterstützen möchte: [ko-fi.com/alpha10](https://ko-fi.com/alpha10)
 
+
 ---
+
 
 ## English
 
