@@ -1,91 +1,74 @@
-<div align="center">
+# Alpha10 Admin Toolbox Pro
 
-# 🛠️ Alpha10 Admin Toolbox Pro
+![Version](https://img.shields.io/badge/Version-2.6.3-2E5496)
+![Windows](https://img.shields.io/badge/Windows-10_%7C_11-0078D4)
+![PowerShell](https://img.shields.io/badge/PowerShell-5.1-5391FE)
+![Lizenz](https://img.shields.io/badge/Lizenz-Freeware_privat-8A6D00)
 
-**166 Windows-Admin-Werkzeuge in einer Oberfläche · 166 Windows admin tools in one interface**
+Deutsch | [English](#english)
 
-![Version](https://img.shields.io/badge/Version-2.6.2_Final-2E5496)
-![Windows](https://img.shields.io/badge/Windows-10_%7C_11-0078D4?logo=windows)
-![Arch](https://img.shields.io/badge/32_%2B_64_Bit-grey)
-![PowerShell](https://img.shields.io/badge/PowerShell-5.1-5391FE?logo=powershell&logoColor=white)
-![License](https://img.shields.io/badge/Lizenz-Freeware%20privat%20%2F%20Verein%20%2F%20Schule-8A6D00)
+Werkzeugkasten für Windows 10 und 11 mit 165 Admin- und Diagnosefunktionen in einem Fenster. Eine EXE, keine Installation, keine Telemetrie.
 
-🇩🇪 [Deutsch](#-deutsch) · 🇬🇧 [English](#-english)
+## Was drin ist
 
-</div>
+| Reiter | Inhalt |
+|---|---|
+| Dashboard | Systemübersicht, Health Score, Supportstatus mit Enddatum, Lizenz, Berichte, Diagnose-ZIP |
+| Wartung | DISM, SFC, Check Disk mit Live-Ausgabe, Bereinigung, Update-Reparatur, Wiederherstellungspunkt |
+| Netzwerk | Diagnoseprofil, Ping, Traceroute, Porttest, DNS, WLAN-Bericht, SMB-Freigaben, Domäne |
+| Sicherheit | Schnellcheck, Defender, Kernisolierung/VBS, Smart App Control, UAC, BitLocker, RDP, SMBv1 |
+| Dienste, Prozesse | Steuern per Auswahlliste, unsignierte Prozesse, Autostart, Portbesitzer |
+| Benutzer | Lokale Konten anlegen, sperren, löschen, Kennwort, Administratorengruppe |
+| Tools & Logs | Ereignisse, Update-Historie, Programme deinstallieren, Treiber, Tasks, GPResult, HTML-Bericht |
 
----
+Favoriten per Rechtsklick, Suchfeld unten links, Hell/Dunkel und Deutsch/Englisch umschaltbar.
 
-## 🇩🇪 Deutsch
+## Start
 
-Admin- und Diagnose-Werkzeugkasten für Windows 10 und 11. Keine Installation, keine Telemetrie, eine EXE.
+`AdminToolBox.exe` starten. Anzeigen funktionieren ohne Adminrechte, für Änderungen am System oben auf „Als Admin neu starten“ klicken. Kurzanleitung: `Readme.pdf`, ausführlicher: `Alpha10-Admin-Toolbox-Handbuch.pdf`.
 
-### ✨ Funktionen
+Selbst bauen (einmalig `Install-Module ps2exe -Scope CurrentUser`):
 
-- 📊 **Dashboard** – Systemübersicht, Health Score, Lizenz, Berichte & Diagnose-ZIP
-- 🧰 **Wartung** – DISM, SFC, Check Disk mit Live-Ausgabe, Bereinigung, Wiederherstellungspunkt
-- 🌐 **Netzwerk** – Ping, Traceroute, Ports, DNS, WLAN, SMB-Freigaben, Domäne
-- 🛡️ **Sicherheit** – Schnellcheck, Defender, Firewall, BitLocker, RDP-Risiko, SMBv1
-- ⚙️ **Dienste & Prozesse** – verwalten per Auswahlliste, unsignierte Prozesse, Autostart
-- 👤 **Benutzer** – lokale Konten anlegen, sperren, Passwort, Admin-Gruppe
-- 📜 **Tools & Logs** – Ereignisse, Programme, Treiber, Tasks, GPO, HTML-Bericht
+```powershell
+powershell -ExecutionPolicy Bypass -File build.ps1
+```
 
-⭐ Favoriten per Rechtsklick · 🔍 Suchfeld · 🌗 Hell/Dunkel · 🇩🇪/🇬🇧 umschaltbar
+## Datenschutz
 
-### 🔒 Datenschutz
+Es werden keine Daten an mich oder Dritte gesendet. Netzwerktests gehen nur auf Knopfdruck an öffentliche Server. Logs und Berichte bleiben lokal unter `C:\Temp\Alpha10-Admin-Toolbox`.
 
-Keine Daten an Entwickler oder Dritte. Netzwerktests erreichen nur auf Knopfdruck öffentliche Server. Logs bleiben lokal unter `C:\Temp\Alpha10-Admin-Toolbox`.
+## Haftung
 
-### ⚠️ Haftungsausschluss
+Einige Funktionen ändern Firewall, Registry, Dienste und Benutzerkonten. Nutzung auf eigene Verantwortung, vorher einen Wiederherstellungspunkt anlegen.
 
-Einige Funktionen ändern Firewall, Registry, Dienste und Konten. **Nutzung auf eigene Verantwortung** – keine Haftung für Schäden oder Datenverlust. Vorher einen Wiederherstellungspunkt anlegen.
+## Lizenz
 
-### 📜 Lizenz
+Freeware für Privatpersonen, gemeinnützige Vereine und Schulen. Kommerzielle Nutzung nur mit schriftlicher Genehmigung, Anfrage über [alpha10.de](https://alpha10.de). Weitergabe nur unverändert und kostenlos. Volltext: [LICENSE.txt](LICENSE.txt).
 
-**Freeware** – kostenlos für **Privatpersonen** (private Nutzung), **gemeinnützige Vereine** und **Schulen**.
-**Kommerzielle Nutzung ist nicht erlaubt** (Unternehmen, Selbstständige für ihre Arbeit, Firmengeräte, bezahlte IT-Dienstleistungen) – eine kommerzielle Lizenz kann über [alpha10.de](https://alpha10.de) angefragt werden.
-Die EXE darf **unverändert und kostenlos** weitergegeben werden. Vollständiger Text: [LICENSE.txt](LICENSE.txt), im Programm über „Lizenz“ in der Statusleiste.
-
----
-
-## 🇬🇧 English
-
-Admin and diagnostics toolbox for Windows 10 and 11. No installation, no telemetry, a single EXE.
-
-### ✨ Features
-
-- 📊 **Dashboard** – system overview, health score, license, reports & diagnostic ZIP
-- 🧰 **Maintenance** – DISM, SFC, Check Disk with live output, cleanup, restore point
-- 🌐 **Network** – ping, traceroute, ports, DNS, Wi-Fi, SMB shares, domain
-- 🛡️ **Security** – quick check, Defender, firewall, BitLocker, RDP risk, SMBv1
-- ⚙️ **Services & Processes** – manage via pick lists, unsigned processes, startup
-- 👤 **Users** – create and disable local accounts, passwords, admin group
-- 📜 **Tools & Logs** – events, programs, drivers, tasks, GPO, HTML report
-
-⭐ Favorites via right-click · 🔍 Search box · 🌗 Light/Dark · 🇩🇪/🇬🇧 switchable
-
-### 🔒 Privacy
-
-No data is sent to the developer or third parties. Network tests reach public servers only on demand. Logs stay local in `C:\Temp\Alpha10-Admin-Toolbox`.
-
-### ⚠️ Disclaimer
-
-Some functions change the firewall, registry, services and accounts. **Use at your own risk** – no liability for damage or data loss. Create a restore point first.
-
-### 📜 License
-
-**Freeware** – free for **private individuals** (private use), **non-profit associations** and **schools**.
-**Commercial use is not permitted** (companies, self-employed persons for their work, business devices, paid IT services) – a commercial license can be requested via [alpha10.de](https://alpha10.de).
-The EXE may be passed on **unchanged and free of charge**. Full text: [LICENSE.txt](LICENSE.txt), in the program via “License” in the status bar.
-
-### ☕ Support
-
-[♥ Support the developer](https://ko-fi.com/alpha10)
+Wer das Projekt unterstützen möchte: [ko-fi.com/alpha10](https://ko-fi.com/alpha10)
 
 ---
 
-<div align="center">
+## English
 
-Alpha10 Admin Toolbox Pro · [Lizenz / License](LICENSE.txt)
+Toolbox for Windows 10 and 11 with 165 admin and diagnostic functions in one window. Single EXE, no installation, no telemetry.
 
-</div>
+| Tab | Contents |
+|---|---|
+| Dashboard | System overview, health score, support status with end date, license, reports, diagnostic ZIP |
+| Maintenance | DISM, SFC, Check Disk with live output, cleanup, update repair, restore point |
+| Network | Diagnostic profile, ping, traceroute, port test, DNS, Wi-Fi report, SMB shares, domain |
+| Security | Quick check, Defender, core isolation/VBS, Smart App Control, UAC, BitLocker, RDP, SMBv1 |
+| Services, Processes | Control via pick lists, unsigned processes, startup, port owner |
+| Users | Create, disable, delete local accounts, passwords, admin group |
+| Tools & Logs | Events, update history, uninstall programs, drivers, tasks, GPResult, HTML report |
+
+Run `AdminToolBox.exe`. Read-only views work without admin rights; for system changes click "Restart as admin". The UI switches between German and English.
+
+No data is sent to the developer or third parties. Some functions change the firewall, registry, services and accounts, so use it at your own risk and create a restore point first.
+
+Freeware for private individuals, non-profit associations and schools. Commercial use requires written permission (request via [alpha10.de](https://alpha10.de)). Full text: [LICENSE.txt](LICENSE.txt).
+
+---
+
+© Alpha10.de 2026
