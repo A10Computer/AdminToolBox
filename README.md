@@ -63,7 +63,7 @@ Run `AdminToolBox.exe`. Read-only views work without admin rights; for system ch
 
 No data is sent to the developer or third parties. Some functions change the firewall, registry, services and accounts, so use it at your own risk and create a restore point first.
 
-Freeware for private individuals, non-profit associations and schools. Commercial use requires written permission (request via [alpha10.de](https://alpha10.de)). Full text: [LICENSE.txt](LICENSE.txt).
+Freeware for private individuals, non-profit associations and schools. Commercial use requires written permission (request via [alpha10.de](https://alpha10.de)).
 
 ---
 
