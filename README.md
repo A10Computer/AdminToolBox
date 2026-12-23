@@ -37,10 +37,9 @@ Einige Funktionen ändern Firewall, Registry, Dienste und Benutzerkonten. Nutzun
 
 ## Lizenz
 
-Freeware für Privatpersonen, gemeinnützige Vereine und Schulen. Kommerzielle Nutzung nur mit schriftlicher Genehmigung, Anfrage über [alpha10.de](https://alpha10.de). 
-Weitergabe nur unverändert und kostenlos. Volltext: [LICENSE.txt](LICENSE.txt).
+Freeware für Privatpersonen, gemeinnützige Vereine und Schulen.
 
-Wer das Projekt unterstützen möchte: [ko-fi.com/alpha10](https://ko-fi.com/alpha10)
+Webseite und download: https://alpha10.de/tools/Windows-Admin-ToolBox-Pro.php
 
 
 ---
@@ -67,5 +66,7 @@ No data is sent to the developer or third parties. Some functions change the fir
 Freeware for private individuals, non-profit associations and schools. Commercial use requires written permission (request via [alpha10.de](https://alpha10.de)). Full text: [LICENSE.txt](LICENSE.txt).
 
 ---
+
+Download: https://alpha10.de/tools/Windows-Admin-ToolBox-Pro.php
 
 © Alpha10.de 2026
