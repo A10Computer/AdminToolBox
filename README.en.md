@@ -9,9 +9,9 @@
 
 DISM, SFC, ipconfig, netstat and half a dozen PowerShell commands: what you keep typing on Windows PCs sits behind buttons here. 165 tools in one window, with readable output. The program is a single EXE, there is nothing to install.
 
-![Security quick check](docs/screenshot-en.png)
+![Security quick check](screenshot-en.png)
 
-The data in the screenshot is made up.
+TOOL-Website and Download: https://alpha10.de/tools/Windows-Admin-ToolBox-Pro.php
 
 ## What you can do with it
 
@@ -40,7 +40,7 @@ The data in the screenshot is made up.
 
 ## Getting started
 
-1. Download the ZIP from [alpha10.de](https://alpha10.de) and unpack it.
+1. Download the ZIP from [alpha10.de](https://alpha10.de/tools/Windows-Admin-ToolBox-Pro.php) and unpack it.
 2. Run `AdminToolBox.exe`.
 3. For changes to the system, click "Restart as admin" at the top.
 
@@ -58,19 +58,10 @@ Most tools only read. The program asks before major changes, and changing the sy
 
 It sends no data to me or anyone else and does not look for updates. Network tests go online only when you click them. Logs and reports stay in `C:\Temp\Alpha10-Admin-Toolbox`; logs are deleted after 30 days. To remove everything, delete the EXE and that folder.
 
-## Building it yourself
-
-```powershell
-Install-Module ps2exe -Scope CurrentUser   # once
-powershell -ExecutionPolicy Bypass -File build.ps1
-```
-
-`build.ps1` checks the script and the embedded license text, then creates the EXE and the ZIP. The manual comes from `docs/make_pdfs.py` (Python with reportlab), the screenshots from `docs/make_screenshots.ps1`.
-
 ## License
 
-Freeware for private individuals, non-profit associations and schools. Commercial use needs written permission; just ask via [alpha10.de](https://alpha10.de). You may pass the program on unchanged and free of charge. Use is at your own risk. The full terms are in [LICENSE.txt](LICENSE.txt).
+Freeware for private individuals, non-profit associations and schools. Commercial use needs written permission; just ask via [alpha10.de](https://alpha10.de). You may pass the program on unchanged and free of charge. Use is at your own risk. 
 
 If it saved you some time: [ko-fi.com/alpha10](https://ko-fi.com/alpha10)
 
-© Björn Scherf 2026
+© Alpha10.de 2026
