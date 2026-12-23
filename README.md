@@ -9,7 +9,7 @@ Deutsch | [English](README.en.md)
 
 DISM, SFC, ipconfig, netstat, dazu ein halbes Dutzend PowerShell-Befehle: Was man an einem Windows-PC sonst immer wieder eintippt, liegt hier auf Knöpfen. 165 Werkzeuge in einem Fenster, mit lesbarer Ausgabe. Das Programm ist eine einzelne EXE und wird nicht installiert.
 
-![Sicherheits-Schnellcheck](docs/screenshot-de.png)
+![Sicherheits-Schnellcheck](screenshot-de.png)
 
 Die Daten im Bild sind erfunden.
 
@@ -40,7 +40,7 @@ Die Daten im Bild sind erfunden.
 
 ## Loslegen
 
-1. ZIP von [alpha10.de](https://alpha10.de) laden und entpacken.
+1. ZIP von [alpha10.de](https://alpha10.de/tools/Windows-Admin-ToolBox-Pro.php) laden und entpacken.
 2. `AdminToolBox.exe` starten.
 3. Für Änderungen am System oben auf „Als Admin neu starten“ klicken.
 
