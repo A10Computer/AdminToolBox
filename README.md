@@ -11,7 +11,7 @@ DISM, SFC, ipconfig, netstat, dazu ein halbes Dutzend PowerShell-Befehle: Was ma
 
 ![Sicherheits-Schnellcheck](screenshot-de.png)
 
-Die Daten im Bild sind erfunden.
+Tool-Seite und Download: https://alpha10.de/tools/Windows-Admin-ToolBox-Pro.php
 
 ## Was man damit macht
 
