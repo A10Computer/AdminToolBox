@@ -1,72 +1,65 @@
 # Alpha10 Admin Toolbox Pro
 
-![Version](https://img.shields.io/badge/Version-2.6.3-2E5496)
+![Version](https://img.shields.io/badge/Version-2.6.5-2E5496)
 ![Windows](https://img.shields.io/badge/Windows-10_%7C_11-0078D4)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5.1-5391FE)
-![Lizenz](https://img.shields.io/badge/Lizenz-Freeware_privat-8A6D00)
+![Lizenz](https://img.shields.io/badge/Lizenz-Freeware-8A6D00)
 
-Deutsch | [English](#english)
+Deutsch | [English](README.en.md)
 
-Werkzeugkasten für Windows 10 und 11 mit 165 Admin- und Diagnosefunktionen in einem Fenster. Eine EXE, keine Installation, keine Telemetrie.
+DISM, SFC, ipconfig, netstat, dazu ein halbes Dutzend PowerShell-Befehle: Was man an einem Windows-PC sonst immer wieder eintippt, liegt hier auf Knöpfen. 165 Werkzeuge in einem Fenster, mit lesbarer Ausgabe. Das Programm ist eine einzelne EXE und wird nicht installiert.
 
-## Was drin ist
+![Sicherheits-Schnellcheck](docs/screenshot-de.png)
 
-| Reiter | Inhalt |
-|---|---|
-| Dashboard | Systemübersicht, Health Score, Supportstatus mit Enddatum, Lizenz, Berichte, Diagnose-ZIP |
-| Wartung | DISM, SFC, Check Disk mit Live-Ausgabe, Bereinigung, Update-Reparatur, Wiederherstellungspunkt |
-| Netzwerk | Diagnoseprofil, Ping, Traceroute, Porttest, DNS, WLAN-Bericht, SMB-Freigaben, Domäne |
-| Sicherheit | Schnellcheck, Defender, Kernisolierung/VBS, Smart App Control, UAC, BitLocker, RDP, SMBv1 |
-| Dienste, Prozesse | Steuern per Auswahlliste, unsignierte Prozesse, Autostart, Portbesitzer |
-| Benutzer | Lokale Konten anlegen, sperren, löschen, Kennwort, Administratorengruppe |
-| Tools & Logs | Ereignisse, Update-Historie, Programme deinstallieren, Treiber, Tasks, GPResult, HTML-Bericht |
+Die Daten im Bild sind erfunden.
 
-Favoriten per Rechtsklick, Suchfeld unten links, Hell/Dunkel und Deutsch/Englisch umschaltbar.
+## Was man damit macht
 
-## Start
+**Überblick verschaffen.** Systemübersicht, ein Health Score von 0 bis 100, der jeden Abzug einzeln nennt, und das Datum, an dem die Sicherheitsupdates für die installierte Windows-Version enden.
 
-`AdminToolBox.exe` starten. Anzeigen funktionieren ohne Adminrechte, für Änderungen am System oben auf „Als Admin neu starten“ klicken. Kurzanleitung: `Readme.pdf`, ausführlicher: `Alpha10-Admin-Toolbox-Handbuch.pdf`.
+**Windows reparieren.** DISM, SFC und Check Disk mit laufender Fortschrittsanzeige. Die Update-Reparatur setzt ein hängendes Windows Update zurück und hebt die alten Ordner als Sicherung auf.
 
-## Datenschutz
+**Netzwerkfehler finden.** Ein Diagnoselauf prüft Adapter, DNS, Gateway, Proxy und die Verbindung nach außen. Dazu kommen Ping, Traceroute, Porttest, der WLAN-Bericht von Windows und eine Suche nach SMB-Freigaben, die für alle offen sind.
 
-Es werden keine Daten an mich oder Dritte gesendet. Netzwerktests gehen nur auf Knopfdruck an öffentliche Server. Logs und Berichte bleiben lokal unter `C:\Temp\Alpha10-Admin-Toolbox`.
+**Sicherheit prüfen.** Der Schnellcheck umfasst Virenschutz, Firewall, UAC, BitLocker, Secure Boot, TPM, Speicherintegrität, Smart App Control und Remotedesktop. Ist ein anderer Virenscanner als Defender aktiv, wird er erkannt.
 
-## Haftung
+**Den PC verwalten.** Dienste steuern, Prozesse beenden, Autostart-Programme ein- und ausschalten, das Programm hinter einem Port finden, lokale Benutzer anlegen, Kennwörter zurücksetzen, Programme deinstallieren. Ausgewählt wird aus Listen mit Suchfeld.
 
-Einige Funktionen ändern Firewall, Registry, Dienste und Benutzerkonten. Nutzung auf eigene Verantwortung, vorher einen Wiederherstellungspunkt anlegen.
+**Berichte schreiben.** Als Text, als farbiges HTML oder als Diagnose-ZIP mit Logs für denjenigen, der weiterhilft.
+
+| Reiter | Werkzeuge | Inhalt |
+|---|---|---|
+| Dashboard | 20 | Übersicht, Health Score, Supportstatus, Lizenz, Datenträger, Berichte |
+| Wartung | 26 | DISM, SFC, Check Disk, Bereinigung, Update-Reparatur, Wiederherstellungspunkt, Registry-Backup |
+| Netzwerk | 39 | Diagnose, Ping, Ports, DNS, WLAN, SMB-Freigaben, Domäne, Wake-on-LAN |
+| Sicherheit | 22 | Schnellcheck, Updates, Defender, Kernisolierung, UAC, BitLocker, RDP, SMBv1 |
+| Dienste | 9 | Status, Starttyp, Dienstkonto, gestoppte Auto-Dienste |
+| Prozesse | 9 | Speicher, Portbesitzer, unsignierte Prozesse, Autostart |
+| Benutzer | 11 | Lokale Konten, Kennwörter, Administratoren, Anmeldungen |
+| Tools & Logs | 29 | Ereignisse, Update-Historie, Programme, Treiber, Tasks, Gruppenrichtlinien |
+
+## Loslegen
+
+1. ZIP von [alpha10.de](https://alpha10.de) laden und entpacken.
+2. `AdminToolBox.exe` starten.
+3. Für Änderungen am System oben auf „Als Admin neu starten“ klicken.
+
+Die EXE ist nicht signiert. SmartScreen kann deshalb beim ersten Start warnen („Weitere Informationen“, dann „Trotzdem ausführen“).
+
+Ein Rechtsklick auf eine Schaltfläche legt sie als Favorit ab. Das Feld unten links durchsucht alle Werkzeuge. Sprache (Deutsch/Englisch) und helles oder dunkles Design stellt man oben rechts um. Die PDF-Anleitung führt auf Deutsch und Englisch durch die häufigsten Aufgaben.
+
+## Voraussetzungen
+
+Windows 10 oder 11, 32 oder 64 Bit. PowerShell 5.1 und .NET Framework 4 sind dort schon dabei. Einzelne Funktionen hängen von der Edition ab, die BitLocker-Verwaltung fehlt zum Beispiel in Windows Home. Das Programm sagt, wenn etwas nicht verfügbar ist.
+
+## Was es ändert und was nicht
+
+Die meisten Werkzeuge lesen nur. Vor größeren Eingriffen fragt das Programm nach, und Änderungen am System brauchen Adminrechte. Lebenswichtige Dienste schaltet das Programm nicht ab, und Prozesse, deren Ende Windows abstürzen ließe, beendet es nicht. Vor größeren Reparaturen trotzdem einen Wiederherstellungspunkt anlegen.
+
+Es sendet keine Daten an mich oder andere und sucht nicht nach Updates. Netzwerktests gehen nur auf Knopfdruck ins Internet. Logs und Berichte bleiben unter `C:\Temp\Alpha10-Admin-Toolbox`, Logs werden nach 30 Tagen gelöscht. Zum Entfernen die EXE und diesen Ordner löschen.
 
 ## Lizenz
 
-Freeware für Privatpersonen, gemeinnützige Vereine und Schulen.
-
-Webseite und download: https://alpha10.de/tools/Windows-Admin-ToolBox-Pro.php
-
-
----
-
-
-## English
-
-Toolbox for Windows 10 and 11 with 165 admin and diagnostic functions in one window. Single EXE, no installation, no telemetry.
-
-| Tab | Contents |
-|---|---|
-| Dashboard | System overview, health score, support status with end date, license, reports, diagnostic ZIP |
-| Maintenance | DISM, SFC, Check Disk with live output, cleanup, update repair, restore point |
-| Network | Diagnostic profile, ping, traceroute, port test, DNS, Wi-Fi report, SMB shares, domain |
-| Security | Quick check, Defender, core isolation/VBS, Smart App Control, UAC, BitLocker, RDP, SMBv1 |
-| Services, Processes | Control via pick lists, unsigned processes, startup, port owner |
-| Users | Create, disable, delete local accounts, passwords, admin group |
-| Tools & Logs | Events, update history, uninstall programs, drivers, tasks, GPResult, HTML report |
-
-Run `AdminToolBox.exe`. Read-only views work without admin rights; for system changes click "Restart as admin". The UI switches between German and English.
-
-No data is sent to the developer or third parties. Some functions change the firewall, registry, services and accounts, so use it at your own risk and create a restore point first.
-
-Freeware for private individuals, non-profit associations and schools. Commercial use requires written permission (request via [alpha10.de](https://alpha10.de)).
-
----
-
-Download: https://alpha10.de/tools/Windows-Admin-ToolBox-Pro.php
+Freeware für Privatpersonen, gemeinnützige Vereine und Schulen. Kommerzielle Nutzung braucht eine schriftliche Genehmigung, Anfrage über [alpha10.de](https://alpha10.de). Weitergeben darf man das Programm unverändert und kostenlos. Die Nutzung erfolgt auf eigene Verantwortung. 
 
 © Alpha10.de 2026
